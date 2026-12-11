@@ -9,8 +9,6 @@
 \setlength{\emergencystretch}{3em}
 % ---------- Graphiques ----------
 \usepackage{graphicx}
-% Images du projet : dossier figures à la racine du dépôt et logo dans rapport/images
-\graphicspath{{../figures/}{images/}}
 \usepackage{xcolor}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,patterns,positioning,calc,babel}
@@ -64,9 +62,9 @@
 
 % Logo optionnel : pas d'erreur si logo.png est absent
 \newcommand{\logopg}{%
-	\IfFileExists{images/logo.png}%
-	{\includegraphics[height=2.8cm]{images/logo.png}}%
-	{\fbox{\parbox[c][2.8cm][c]{2.8cm}{\centering\footnotesize images/logo.png\\introuvable}}}%
+	\IfFileExists{logo.png}%
+	{\includegraphics[height=2.8cm]{logo.png}}%
+	{\fbox{\parbox[c][2.8cm][c]{2.8cm}{\centering\footnotesize logo.png\\introuvable}}}%
 }
 
 % Triple cadre (bleu épais, brun fin, bleu fin)
@@ -484,7 +482,7 @@
 	
 	\begin{figure}[H]
 		\centering
-		\includegraphics[width=0.72\textwidth]{figure5_maillage_EF_P1.png}
+		\includegraphics[width=0.72\textwidth]{maillhabitat.png}
 		\caption{Maillage triangulaire non structuré généré avec FreeFem++.}
 		\label{fig:maillage-freefem}
 	\end{figure}
@@ -1034,7 +1032,7 @@
 	
 	\begin{figure}[H]
 		\centering
-		\includegraphics[width=0.72\textwidth]{figure5_maillage_EF_P1.png}
+		\includegraphics[width=0.72\textwidth]{maillage.png}
 		\caption{Maillage EF-P1 généré par FreeFem++ et directement utilisé par Python.}
 		\label{fig:maillage}
 	\end{figure}
@@ -1272,7 +1270,7 @@
 	
 	\begin{figure}[H]
 		\centering
-		\includegraphics[width=0.85\textwidth]{../etape5_temperature.png}
+		\includegraphics[width=0.85\textwidth]{etape5_temperature.png}
 		\caption{Champ de température obtenu avec une condition de Neumann non homogène.}
 		\label{fig:etape5_temperature}
 	\end{figure}
@@ -1334,7 +1332,7 @@
 	
 	\begin{figure}[H]
 		\centering
-		\IfFileExists{../figures/etape6_temperature_freefem.png}{\includegraphics[width=0.85\textwidth]{../figures/etape6_temperature_freefem.png}}{\fbox{\parbox{0.8\textwidth}{\centering Figure non disponible dans le dossier figures du dépôt.}}}
+		\includegraphics[width=0.85\textwidth]{etape6_temperature_freefem.png}
 		\caption{Distribution de la température obtenue avec FreeFem++ à l'étape 6.}
 		\label{fig:etape6_freefem}
 	\end{figure}
@@ -1423,23 +1421,23 @@
 	\appendix
 	\section{Script FreeFem++ de référence}
 	\label{annexe:freefem}
-	\lstinputlisting[style=edpstyle, caption={Script \texttt{chauffage.edp} -- maillage et résolution de référence}]{../chauffage.edp}
+	\lstinputlisting[style=edpstyle, caption={Script \texttt{chauffage.edp} -- maillage et résolution de référence}]{chauffage.edp}
 	
 	\section{Solveur Python et étude de la puissance}
 	\label{annexe:python}
-	\lstinputlisting[style=codestyle, caption={Script \texttt{chauffage.py} -- solveur EF-P1 et étude de la puissance des radiateurs}]{../chauffage.py}
+	\lstinputlisting[style=codestyle, caption={Script \texttt{chauffage.py} -- solveur EF-P1 et étude de la puissance des radiateurs}]{chauffage.py}
 	
 	\section{Étape 5 : maillage avec Neumann non homogène}
 	\label{annexe:maillage5}
-	\lstinputlisting[style=edpstyle, caption={Script \texttt{etape5\_maillage.edp} -- maillage de l'étape 5}]{../etape5_maillage.edp}
+	\lstinputlisting[style=edpstyle, caption={Script \texttt{etape5\_maillage.edp} -- maillage de l'étape 5}]{etape5_maillage.edp}
 	
 	\section{Étape 5 : solveur Python}
 	\label{annexe:etape5}
-	\lstinputlisting[style=codestyle, caption={Script \texttt{chauffage\_etape5.py} -- résolution avec Neumann non homogène}]{../chauffage_etape5.py}
+	\lstinputlisting[style=codestyle, caption={Script \texttt{chauffage\_etape5.py} -- résolution avec Neumann non homogène}]{chauffage_etape5.py}
 	
 	\section{Étape 6 -- Option 3 : solveur équivalent en FreeFem++}
 	\label{annexe:etape6}
-	\lstinputlisting[style=edpstyle, caption={Script \texttt{etape6\_option3\.edp} -- solveur équivalent FreeFem++}]{../etape6_option3.edp}
+	\lstinputlisting[style=edpstyle, caption={Script \texttt{etape6\_option3\.edp} -- solveur équivalent FreeFem++}]{etape6_option3.edp}
 	
 	\section{Fichiers de résultats}
 	L'exécution du solveur Python de l'étape 5 produit le fichier
