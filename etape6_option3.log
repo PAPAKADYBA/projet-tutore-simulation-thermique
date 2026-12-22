@@ -1,0 +1,29 @@
+ 
+Regions detectees :
+Region 8 -> air
+Region 4 -> radiateur 1
+Region 0 -> radiateur 2
+ 
+Resolution du systeme...
+  -- Solve :
+          min 15  max 275.509
+ 
+CONTROLE DE LA MOYENNE
+Aire du domaine = 30
+Integral de u = 5508.71
+Moyenne = 183.624
+ 
+============================================================
+RESULTATS ETAPE 6 - FREEFEM++
+============================================================
+Temperature minimale = 15 degC
+Temperature maximale = 275.509 degC
+Temperature moyenne = 183.624 degC
+============================================================
+FIN DE L'ETAPE 6
+============================================================
+times: compile 0.193s, execution 0.287s,  mpirank:0
+ ######## unfreed pointers   183 Nb pointer,   0Bytes  ,  mpirank 0, memory leak =0
+ CodeAlloc : nb ptr  4261,  size :547720 mpirank: 0
+Ok: Normal End
+ try getConsole C:\Users\HP ELITEBOOK\OneDrive\Bureau\Maths & Mod\L3 SEMESTRE 6\Mon_proj_tut\etape6_option3.edp

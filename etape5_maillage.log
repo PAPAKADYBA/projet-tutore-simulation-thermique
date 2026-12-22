@@ -1,0 +1,29 @@
+   70 : cout << "uD = " << uD << " degC sur le label 2" << endl;
+   71 : cout << "g = " << g << " W/m^2 sur le label 3" << endl;
+   72 : cout << "Temperature min = " << u[].min << " C" << endl;
+   73 : cout << "Temperature max = " << u[].max << " C" << endl;
+   74 :
+   75 : plot(u,fill=true,value=true,wait=true,
+   76 :      cmm="Etape 5 - Temperature avec Neumann non homogene");
+   77 :
+   78 : savemesh(Th,"habitation_etape5.mesh");
+   79 : { ofstream fu("temperature_etape5.txt"); fu << u[] << endl; }
+   80 :  sizestack + 1024 =3336  ( 2312 )
+ 
+  --  mesh:  Nb of Triangles =   3366, Nb of Vertices 1772
+  -- Solve :
+          min 15  max 275.347
+Etape 5
+lambda air = 0.25
+lambda radiateur = 1
+f = 50 W/m^3
+uD = 15 degC sur le label 2
+g = 5 W/m^2 sur le label 3
+Temperature min = 15 C
+Temperature max = 275.347 C
+  number of required edges : 0
+times: compile 0.21s, execution 0.371s,  mpirank:0
+ ######## unfreed pointers   131 Nb pointer,   0Bytes  ,  mpirank 0, memory leak =0
+ CodeAlloc : nb ptr  4654,  size :563208 mpirank: 0
+Ok: Normal End
+ try getConsole C:\Users\HP ELITEBOOK\OneDrive\Bureau\MM\L3 SEMESTRE 6\Mon_proj_tut\etape5_maillage.edp

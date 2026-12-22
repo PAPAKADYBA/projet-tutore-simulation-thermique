@@ -1,0 +1,15 @@
+ETAPE 5 - NEUMANN NON HOMOGENE
+================================
+Maillage : habitation_etape5.mesh
+Noeuds : 1756
+Triangles : 3334
+Lambda air = 0.25
+Lambda radiateur = 1.0
+f radiateurs = 50.0 W/m^3
+uD = 15.0 degC
+g = 5.0 W/m^2
+Aire = 30.000000000000
+Integral de u = 5508.706387609848
+Tmin = 15.000000 degC
+Tmax = 275.509108 degC
+Tmoy = 183.623546 degC
